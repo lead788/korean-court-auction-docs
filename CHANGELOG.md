@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+
+- 문서 조회는 준비된 문서를 바로 돌려주고, 아직 준비되지 않은 물건은 요금 없이 `COURT_AUCTION_NOT_PREPARED`(422)로 답합니다. 안내된 시간 뒤 같은 요청을 다시 보내면 됩니다.
+- Document lookup returns documents right away, or `COURT_AUCTION_NOT_PREPARED` (422) at no charge when they are not ready yet. Send the same request again after the given delay.
+
 ## 1.0.5
 
 - README 의 에이픽 전체 상품 표를 최신 목록으로 갱신했습니다(경매 물건 권리분석 묶음·기업 공시 분석 등 새 상품 반영, 폐지 상품 제외).

@@ -30,7 +30,7 @@ export interface GetCourtAuctionDocsInput {
 	doc_type?: string;
 	/** 같은 요청을 두 번 접수·과금하지 않도록 막는 키(최대 64자)입니다. 응답을 못 받아 다시 보낼 때 같은 값을 쓰면 기존 작업을 돌려줍니다. 같은 키로 다른 요청을 보내면 거절됩니다. */
 	idempotency_key?: string;
-	/** 접수 응답의 작업 번호입니다. 접수한 계정으로만 조회됩니다. */
+	/** 자료 요청 응답의 작업 번호입니다. 요청한 계정으로만 조회됩니다. */
 	job_id: string;
 }
 /** 법원 경매 문서 조회 */
